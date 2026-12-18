@@ -5,7 +5,7 @@ Sitio web institucional multipágina con arquitectura plana para **Construction 
 - **Dominio oficial:** [https://construction-analytics.online/](https://construction-analytics.online/)
 - **Correo oficial:** commercial@construction-analytics.online
 - **Canal de atención directa:** Canal oficial de WhatsApp
-- **Número para enlaces técnicos WhatsApp:** `51993463118`
+- **Número para enlaces técnicos WhatsApp:** `51926298119`
 - **Dirección física:** Av. Javier Prado 757, piso 10, Magdalena, Lima 17, Perú
 - **Año:** 2026
 
@@ -97,7 +97,7 @@ Para publicar el sitio en GoDaddy:
 El formulario en `contacto.html` no requiere backend ni base de datos:
 - **Validación en el navegador:** Comprueba nombre, formato de correo, teléfono, mensaje y consentimiento obligatorio de la política de privacidad.
 - **Soporte de parámetro `?interes=`:** Permite preseleccionar un programa o solución (`contacto.html?interes=analitica-power-bi`, etc.) validando contra una lista blanca segura en `main.js`.
-- **Generación de mensaje estructurado:** Construye un texto ordenado y abre automáticamente el canal oficial de WhatsApp (`51993463118`).
+- **Generación de mensaje estructurado:** Construye un texto ordenado y abre automáticamente el canal oficial de WhatsApp (`51926298119`).
 - **Seguridad:** Utiliza `textContent` para mensajes de estado en pantalla, evitando vulnerabilidades XSS por `innerHTML`.
 
 ---

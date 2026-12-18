@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       // Construcción del mensaje estructurado para WhatsApp
-      const numeroDestino = '51993463118';
+      const numeroDestino = '51926298119';
       const lineasMensaje = [
         '¡Hola Construction Analytics!',
         'Deseo solicitar información desde el sitio web institucional.',
